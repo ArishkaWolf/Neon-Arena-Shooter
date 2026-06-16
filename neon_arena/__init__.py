@@ -1,0 +1,1 @@
+"""Neon Arena Shooter package."""

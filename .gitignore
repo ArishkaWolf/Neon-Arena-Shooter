@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.idea/
+save_data.json
+settings.json
+.venv/
+venv/
